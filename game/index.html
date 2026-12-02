@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NOVA HARVEST — a neon arcade catch game</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%; background: #05060f;
+    overflow: hidden; font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  }
+  #stage {
+    position: absolute; inset: 0; display: flex;
+    align-items: center; justify-content: center;
+  }
+  canvas {
+    display: block; background: #070818;
+    box-shadow: 0 0 60px rgba(64, 224, 255, 0.18), 0 0 120px rgba(150, 80, 255, 0.12);
+    border-radius: 6px;
+  }
+  #hint {
+    position: absolute; left: 0; right: 0; bottom: 10px; text-align: center;
+    color: #5b6b8c; font-size: 12px; letter-spacing: 0.08em;
+    pointer-events: none; user-select: none;
+  }
+</style>
+</head>
+<body>
+<div id="stage"><canvas id="game" width="960" height="640"></canvas></div>
+<div id="hint">ARROWS / A D / MOUSE TO MOVE &nbsp;·&nbsp; P PAUSE &nbsp;·&nbsp; R RESTART</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
